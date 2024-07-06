@@ -1,0 +1,57 @@
+# 4조 사과하지말조 👨‍👨‍👦‍👦
+
+# [Home](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki)
+
+## [Product Backlog](https://github.com/orgs/FRONTENDSCHOOL10/projects/2)
+
+## [Flow Chart]()
+
+- [[💡 프로젝트 설명|프로젝트 설명서]]
+- [[🗂 기술 스택|🗂-기술-스택]]
+- [[🔦 플로우 차트|플로우 차트]]
+- [[📜 협업 가이드|📜-협업-가이드]]
+
+## Progress
+
+<details>
+    <summary>🎤 데일리 스크럼 </summary>
+
+- [2024-07-05-(금)](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9005%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC%E2%80%90%EC%8A%A4%ED%81%AC%EB%9F%BC.md)
+
+</details>
+
+
+<details>
+    <summary>✍ 회의록 </summary>
+
+- [2024-07-05-(금)]()
+
+</details>
+
+
+<details>
+    <summary>📘 주간 스프린트 회의 </summary>
+
+<details>
+  <summary>1주차 스프린트</summary>
+</details>
+
+<details>
+<summary>2주차 스프린트</summary>
+</details>
+
+</details>
+
+<details>
+    <summary>📑 주간 스프린트 회고 </summary>
+
+<details>
+<summary>📝 1주차 주간 회고</summary>
+
+</details>
+
+<details>
+<summary>📝 2주차 주간 회고</summary>
+
+</details>
+ </summary>
