@@ -17,6 +17,7 @@
     <summary>🎤 데일리 스크럼 </summary>
 
 - [2024-07-05-(금)](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9005%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC%E2%80%90%EC%8A%A4%ED%81%AC%EB%9F%BC.md)
+- [2024-07-08-(월)](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9008%E2%80%90(%EC%9B%94))
 
 </details>
 
@@ -25,7 +26,6 @@
     <summary>✍ 회의록 </summary>
 
 - [2024-07-05-(금)](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9005%E2%80%90%ED%9A%8C%EC%9D%98%EB%A1%9D.md)
-- [2024-07-08-(월)](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9008%E2%80%90(%EC%9B%94))
 
 </details>
 
