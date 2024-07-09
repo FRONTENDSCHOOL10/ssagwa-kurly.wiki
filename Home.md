@@ -37,7 +37,7 @@
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |  | 1 | 2 | 3 | 4 | [5](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9005%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC%E2%80%90%EC%8A%A4%ED%81%AC%EB%9F%BC.md) | 6 |
-| 7 | [8](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9008%E2%80%90(%EC%9B%94)) | [9]https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9009%E2%80%90(%ED%99%94) | 10 | 11 | 12 | 13 |
+| 7 | [8](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9008%E2%80%90(%EC%9B%94)) | [9](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9009%E2%80%90(%ED%99%94)) | 10 | 11 | 12 | 13 |
 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |
 | 28 | 29 | 30 | 31 |  |  |  |
