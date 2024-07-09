@@ -3,7 +3,7 @@
 >팀 그라운드 룰, 스크럼, 회고 과정을 기록하는 공간입니다.
 <br>
 
-<!-- 추후 커버사진 첨부하기 -->
+<img src="https://velog.velcdn.com/images/zidoopal/post/75de1463-31ba-488b-b2b2-7b4f61b90b58/image.png" width="600" height="300" /><br>
 ## 사과(sagwa) 컬리는 어떤 서비스인가요?
 - 2024년 7월 5일 ~ 7월 19일 진행
 - 마켓컬리 클론 코딩
