@@ -38,33 +38,3 @@
 
 </details>
 
-
-<details>
-    <summary>📘 주간 스프린트 회의 </summary>
-
-<details>
-  <summary>1주차 스프린트</summary>
-</details>
-
-<details>
-<summary>2주차 스프린트</summary>
-</details>
-
-</details>
-
-<details>
-    <summary>📑 주간 스프린트 회고 </summary>
-
-<details>
-<summary>📝 1주차 주간 회고</summary>
-
-</details>
-
-<details>
-<summary>📝 2주차 주간 회고</summary>
-
-</details>
- </summary>
-
-<br>
-
