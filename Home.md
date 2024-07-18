@@ -11,6 +11,10 @@
 
 <img src="https://velog.velcdn.com/images/zidoopal/post/5325f416-4d2b-4f72-89c0-f9849e013c0b/image.png" width="600px" /><br>
 
+<a href="https://www.notion.so/4-63fee7987660469e9602e030f83e54a6">팀 노션</a>  |  <a href="https://github.com/orgs/FRONTENDSCHOOL10/projects/2">백로그</a>  |  <a href="https://www.figma.com/board/JwzVlQpUVE4BurxXXC85DS/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%EC%8A%A4%EC%BF%A8-10%EA%B8%B0---%EB%B0%94%EB%8B%90%EB%9D%BC-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=2-372&t=fdB1wj4jaESKWpDX-1">플로우 차트</a>
+
+<a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FFRONTENDSCHOOL10%2Fssagwa-kurly&count_bg=%23E23E57&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/></a>
+
 <h2>사과컬리(ssagwa-kurly)란? </h2>
 
 <br>
