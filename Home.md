@@ -1,11 +1,21 @@
 <div align="center" style="width: 600px;">
-멋쟁이사자처럼 프론트엔드스쿨 10기<br>
-바닐라 프로젝트 <strong style="font-color:'#E23E57'">4조 - 사과하지말조🙏</strong>의 wiki 페이지 입니다<br>
-팀 그라운드 룰, 스크럼, 회의록, 트러블 슈팅 등을 기록하는 공간입니다.
+
 <br>
-<img src="https://velog.velcdn.com/images/zidoopal/post/5325f416-4d2b-4f72-89c0-f9849e013c0b/image.png" width="100%" /><br>
+<table>
+<div align="center" style="width: 600px;">
+<tr><td>멋쟁이사자처럼 프론트엔드스쿨 10기<br>
+바닐라 프로젝트 <strong style="font-color:'#E23E57'">4조 - 사과하지말조🙏</strong>의 wiki 페이지 입니다<br>
+팀 그라운드 룰 / 스크럼 / 회의록 / 트러블슈팅 등을 기록하는 공간입니다.
+</div>
+</td></tr></table>
+
+<br>
+
+<img src="https://velog.velcdn.com/images/zidoopal/post/5325f416-4d2b-4f72-89c0-f9849e013c0b/image.png" width="600px" /><br>
 
 <h2>사과컬리(ssagwa-kurly)란? </h2>
+
+<br>
 
 <table>
 
