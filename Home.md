@@ -103,4 +103,10 @@
 |          [2024-07-05-(금)](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9005%E2%80%90%ED%9A%8C%EC%9D%98%EB%A1%9D.md)           |                               [2024‐07‐12‐(금)](<https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024‐07‐12‐(금)‐회의록>)                               |
 | [2024‐07‐08‐(월)](<https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9008%E2%80%90(%EC%9B%94)%E2%80%90%ED%9A%8C%EC%9D%98%EB%A1%9D>) | [2024‐07‐15‐(월)](<https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9015%E2%80%90(%EC%9B%94)%E2%80%90%ED%9A%8C%EC%9D%98%EB%A1%9D>) |
 
+<br>
+
+## 데이터베이스 구조
+
+<img src="https://cdn.discordapp.com/attachments/1257886868947603486/1263350008086921317/pb_diagram.png?ex=6699e9e1&is=66989861&hm=c24f80ea8a6b129ae0cacfc4e44368cfe57c13703549f1bbb17ebe722dce636f&" width="100%" />
+
 </div>
