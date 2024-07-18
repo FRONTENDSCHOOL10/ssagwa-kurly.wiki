@@ -33,7 +33,9 @@
     <summary>✍ 회의록 </summary>
 
 - [2024-07-05-(금)](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9005%E2%80%90%ED%9A%8C%EC%9D%98%EB%A1%9D.md)
+- [2024‐07‐08‐(금)](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9008%E2%80%90(%EC%9B%94)%E2%80%90%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2024‐07‐12‐(금)](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024‐07‐12‐(금)‐회의록)
+- [2024‐07‐12‐(금)](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9015%E2%80%90(%EC%9B%94)%E2%80%90%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 </details>
 
