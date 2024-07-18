@@ -13,10 +13,14 @@
 
 <h2>사과컬리(ssagwa-kurly)란? </h2>
 
-[사과컬리](https://ssagwa-kurly.netlify.app/)
+<br>
+
+[사과컬리 페이지로 이동하기 🍎](https://ssagwa-kurly.netlify.app/)
+
 <br>
 
 <table>
+
 
 <tr><th>프로젝트 소개</th></tr>
 
