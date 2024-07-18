@@ -2,11 +2,9 @@
 
 <br>
 <table>
-<div align="center" style="width: 600px;">
 <tr><td>멋쟁이사자처럼 프론트엔드스쿨 10기<br>
 바닐라 프로젝트 <strong style="font-color:'#E23E57'">4조 - 사과하지말조🙏</strong>의 wiki 페이지 입니다<br>
 팀 그라운드 룰 / 스크럼 / 회의록 / 트러블슈팅 등을 기록하는 공간입니다.
-</div>
 </td></tr></table>
 
 <br>
