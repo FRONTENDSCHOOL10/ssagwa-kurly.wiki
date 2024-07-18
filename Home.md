@@ -34,28 +34,28 @@
 <tr><th>프로젝트 목표</th></tr>
 <tr><td>
 
-- 작성
-- 작성
-- 작성
+- 문법 공부만이 아닌 실제 웹 페이지를 만들어보며 자바스크립트에 대한 이해도를 향상시키기
+- 클론 코딩이라도 단순히 따라 만드는 것이 아닌, 더 나은 방법도 고민하면서 만들어보기
+- 협업을 통해 팀워크와 프로젝트 관리 능력 향상 시키기
 </td></tr>
 
 <tr><th>주요 기능</th></tr>
 
 <tr><td>
 
-- 작성
-- 작성
-- 작성
+- 포켓베이스 서버를 이용한 실제 로그인 / 회원가입 기능
+- swiper 라이브러리를 사용한 배너와 상품 진열 / 일정 팝업 기능
+- 상품 진열, 정렬 및 필터링 기능이 있는 상품 목록 페이지
+- 상품 정보, 수량 조절 기능이 포함된 제품 상세 페이지
+- 로컬 스토리지를 통한 장바구니 기능
+
 </td></tr>
 
 <tr><th>기술 스택</th></tr>
 
 <tr><td>
 
-| 분류 | 기술 |
-| ---- | ---- |
 
-## 기술 스택
 
 | 분류                    | 기술                                                                                                                                                                                                                                                                                                                 |
 | ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -106,8 +106,8 @@
 **7월**
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| | 1 | 2 | 3 | 4 | [5](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9005%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC%E2%80%90%EC%8A%A4%ED%81%AC%EB%9F%BC.md) | 6 |
-| 7 | [8](<https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9008%E2%80%90(%EC%9B%94)>) | [9](<https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9009%E2%80%90(%ED%99%94)>) | [10](<https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9010%E2%80%90(%EC%88%98)>) | [11](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9011%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC%E2%80%90%EC%8A%A4%ED%81%AC%EB%9F%BC) | 12 | 13 |
+| | 1 | 2 | 3 | 4 | [5](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9005%E2%80%90(%EA%B8%88)%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC) | 6 |
+| 7 | [8](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9008%E2%80%90(%EC%9B%94)%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC) | [9](<https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9009%E2%80%90(%ED%99%94)>) | [10](<https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9010%E2%80%90(%EC%88%98)>) | [11](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9011%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC%E2%80%90%EC%8A%A4%ED%81%AC%EB%9F%BC) | 12 | 13 |
 | 14 | [15](<https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9015%E2%80%90(%EC%9B%94)%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC>) | [16](<https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9016%E2%80%90(%ED%99%94)%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC>) | [17](<https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9017%E2%80%90(%EC%88%98)%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC>) | [18](<https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki/2024%E2%80%9007%E2%80%9018%E2%80%90(%EB%AA%A9)%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC>) | 19 | 20 |
 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |
 | 28 | 29 | 30 | 31 | | | |
