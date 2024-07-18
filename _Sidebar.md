@@ -2,9 +2,8 @@
 
 # [Home](https://github.com/FRONTENDSCHOOL10/ssagwa-kurly/wiki)
 
-## [Product Backlog](https://github.com/orgs/FRONTENDSCHOOL10/projects/2)
 
-## [Flow Chart]()
+## Journal
 
 - [[💡 프로젝트 설명|프로젝트 설명서]]
 - [[🗂 기술 스택|🗂-기술-스택]]
