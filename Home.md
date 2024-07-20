@@ -9,7 +9,7 @@
 
 <br>
 
-<img src="https://velog.velcdn.com/images/zidoopal/post/5325f416-4d2b-4f72-89c0-f9849e013c0b/image.png" width="600px" /><br>
+<img src="https://github-production-user-asset-6210df.s3.amazonaws.com/32737360/350706078-c9f280e6-b110-40ba-b2e5-c86681cbe332.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240720%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240720T162105Z&X-Amz-Expires=300&X-Amz-Signature=5a6c1a95019d6f5698ed25f64afb7c60667370cfd9878391bb8153fdd8c0ed84&X-Amz-SignedHeaders=host&actor_id=32737360&key_id=0&repo_id=824378204" width="600px" /><br>
 
 <a href="https://www.notion.so/4-63fee7987660469e9602e030f83e54a6">팀 노션</a>  |  <a href="https://github.com/orgs/FRONTENDSCHOOL10/projects/2">백로그</a>  |  <a href="https://www.figma.com/board/JwzVlQpUVE4BurxXXC85DS/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%EC%8A%A4%EC%BF%A8-10%EA%B8%B0---%EB%B0%94%EB%8B%90%EB%9D%BC-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=2-372&t=fdB1wj4jaESKWpDX-1">플로우 차트</a>
 
